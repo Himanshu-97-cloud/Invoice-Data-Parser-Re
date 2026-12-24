@@ -44,7 +44,7 @@ AI-Data-Parser/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Himanshu-97-cloud/Invoice-Data-Parser-Re
 cd AI-Data-Parser
 ```
 
@@ -111,7 +111,7 @@ This project uses a **locally running Ollama model**. Users must install Ollama 
 
 ## 👨‍💻 Author
 
-**Himanshu**
+**Himanshu Pal**
 
 ---
 
